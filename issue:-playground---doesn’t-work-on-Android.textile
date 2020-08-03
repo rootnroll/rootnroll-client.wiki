@@ -1,8 +1,0 @@
-doesn't work on Android
-
-tested:
-also on the playground of ZSH
-
-a10
-
-Chrome Firefox vivaldi brave
